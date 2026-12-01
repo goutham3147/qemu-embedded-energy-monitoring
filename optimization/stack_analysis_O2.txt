@@ -1,0 +1,36 @@
+WHOLE CALL-CHAIN STACK ANALYSIS - O2
+
+Compiler: GNU Arm Embedded GCC 14.2.1
+Target: ARM Cortex-M3
+Platform: QEMU LM3S6965EVB
+
+Deepest identified call chain:
+
+main()                  88 bytes
+send_energy()           16 bytes
+__aeabi_uldivmod        16 bytes
+__udivmoddi4            32 bytes
+--------------------------------
+Estimated total        152 bytes
+
+Other function paths:
+
+main() + uart_send_number()
+88 + 32 = 120 bytes
+
+main() + uart_init()
+88 + 24 = 112 bytes
+
+main() + parse_field()
+88 + 16 = 104 bytes
+
+Target RAM: 65536 bytes
+Initial stack pointer: 0x20010000
+
+Result:
+Estimated deepest identified nested call-chain stack:
+152 bytes.
+
+This is a static estimate, not a runtime-measured
+maximum. Startup, interrupt and exception stack
+requirements are not included.

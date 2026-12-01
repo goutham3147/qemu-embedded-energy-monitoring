@@ -1,0 +1,34 @@
+QEMU UART MANUAL RESET TEST
+===========================
+
+Platform: QEMU 10.2.1
+Target: LM3S6965EVB (ARM Cortex-M3)
+Firmware: Embedded C
+UART: TCP 127.0.0.1:5555
+
+Initial Protection State:
+Relay: OFF
+Status: OVERLOAD LATCHED
+
+Test Input:
+Voltage: 230 V
+Current: 5 A
+Power: 1150 W
+
+Observed Results:
+
+1. Safe reading sent:
+   Power: 1150 W
+   Relay: OFF
+   Status: OVERLOAD LATCHED
+
+2. Manual RESET command sent:
+   Response: MANUAL RESET ACCEPTED
+   Relay: ON
+
+Conclusion:
+The firmware successfully accepted manual recovery
+when the latest measured power was below the reset
+threshold of 1400 W. The virtual relay returned to ON.
+
+Test Result: PASS

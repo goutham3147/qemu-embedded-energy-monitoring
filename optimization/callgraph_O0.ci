@@ -1,0 +1,52 @@
+graph: { title: "main.c"
+node: { title: "uart_init" label: "uart_init\nmain.c:31:6\n16 bytes (static)" }
+node: { title: "uart_receive_char" label: "uart_receive_char\nmain.c:50:6\n4 bytes (static)" }
+node: { title: "uart_send_char" label: "uart_send_char\nmain.c:56:6\n16 bytes (static)" }
+node: { title: "uart_send_string" label: "uart_send_string\nmain.c:62:6\n16 bytes (static)" }
+edge: { sourcename: "uart_send_string" targetname: "uart_send_char" label: "main.c:65:9" }
+node: { title: "uart_send_number" label: "uart_send_number\nmain.c:68:6\n32 bytes (static)" }
+edge: { sourcename: "uart_send_number" targetname: "uart_send_char" label: "main.c:75:9" }
+edge: { sourcename: "uart_send_number" targetname: "uart_send_char" label: "main.c:86:9" }
+node: { title: "parse_field" label: "parse_field\nmain.c:89:5\n32 bytes (static)" }
+node: { title: "send_energy" label: "send_energy\nmain.c:111:6\n48 bytes (static)" }
+node: { title: "__aeabi_uldivmod" label: "__aeabi_uldivmod\n<built-in>" shape : ellipse }
+edge: { sourcename: "send_energy" targetname: "__aeabi_uldivmod" }
+edge: { sourcename: "send_energy" targetname: "__aeabi_uldivmod" }
+edge: { sourcename: "send_energy" targetname: "__aeabi_uldivmod" }
+edge: { sourcename: "send_energy" targetname: "uart_send_number" label: "main.c:118:5" }
+edge: { sourcename: "send_energy" targetname: "uart_send_char" label: "main.c:119:5" }
+edge: { sourcename: "send_energy" targetname: "uart_send_char" label: "main.c:125:9" }
+node: { title: "main" label: "main\nmain.c:130:5\n120 bytes (static)" }
+edge: { sourcename: "main" targetname: "uart_init" label: "main.c:132:5" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:137:5" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:138:5" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:139:5" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:140:5" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:141:5" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:142:5" }
+edge: { sourcename: "main" targetname: "uart_receive_char" label: "main.c:146:18" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:170:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:174:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:178:21" }
+edge: { sourcename: "main" targetname: "parse_field" label: "main.c:190:21" }
+edge: { sourcename: "main" targetname: "parse_field" label: "main.c:191:21" }
+edge: { sourcename: "main" targetname: "parse_field" label: "main.c:192:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:226:33" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:245:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:246:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:247:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:248:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:249:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:250:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:251:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:252:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:253:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:257:25" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:261:25" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:265:25" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:268:21" }
+edge: { sourcename: "main" targetname: "send_energy" label: "main.c:269:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:270:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:274:21" }
+edge: { sourcename: "main" targetname: "uart_send_string" label: "main.c:287:13" }
+}

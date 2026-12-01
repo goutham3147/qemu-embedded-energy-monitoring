@@ -1,0 +1,121 @@
+EXPERIMENTAL RESULTS SUMMARY
+============================
+
+Project:
+Virtual Energy Monitoring and Overload Protection
+System Using ARM Cortex-M3 Through QEMU Simulation
+
+Platform:
+QEMU 10.2.1
+LM3S6965EVB (ARM Cortex-M3)
+Embedded C Firmware
+Python 3.14.4
+UART: TCP 127.0.0.1:5555
+
+1. NORMAL ENERGY MONITORING
+---------------------------
+Input: 230 V, 2 A
+Calculated power: 460 W
+Relay: ON
+Status: NORMAL
+Energy: 0.000256 kWh
+
+2. OVERLOAD BOUNDARY TEST
+-------------------------
+1499 W: Relay ON
+1500 W: Relay ON
+1501 W: Overload timer started
+
+Result: PASS
+
+3. OVERLOAD TRIP TEST
+---------------------
+Overload threshold: 1500 W
+Overload duration: 6000 ms
+Test power: 1610 W
+
+At 2000 ms: Relay ON
+At 4000 ms: Relay ON
+At 6000 ms: Relay OFF
+
+Status: OVERLOAD LATCHED
+Energy accumulation stopped after trip.
+
+Result: PASS
+
+4. MANUAL RESET TEST
+--------------------
+Reset threshold: 1400 W
+Safe test power: 1150 W
+
+Before RESET:
+Relay OFF
+Status OVERLOAD LATCHED
+
+After RESET:
+Relay ON
+Status: Manual reset accepted
+
+Result: PASS
+
+5. INPUT VALIDATION
+-------------------
+Missing field: Rejected
+Numeric overflow: Rejected
+Oversized input: Rejected
+Valid input after oversized line: Accepted
+
+Result: PASS
+
+6. UK-DALE DATASET EVALUATION
+-----------------------------
+Valid records: 30,810
+Overload records: 496
+Trip record: 1,734
+Relay OFF records: 29,077
+Final state: OFF / LATCHED
+Energy while relay ON: 0.159034632 kWh
+
+C evaluator and independent Python reference:
+Matching results.
+
+7. CODE COVERAGE
+----------------
+Protection module:
+Lines covered: 15/15 (100%)
+Branches executed: 10/10
+Branch outcomes: 10/10
+
+Tests passed: 9/9
+
+8. COMPILER OPTIMIZATION
+------------------------
+Compiler: ARM GCC 14.2.1
+
+Optimization levels tested:
+O0, O1, O2, O3, Os, Og
+
+All six builds:
+QEMU UART functional tests passed.
+
+Smallest text size:
+Os = 2488 bytes
+
+Text size reduction compared with O0:
+22.2%
+
+9. SCOPE AND LIMITATIONS
+------------------------
+- Software-only QEMU simulation.
+- No physical sensors or relay hardware.
+- QEMU is not cycle-accurate.
+- Dataset evaluation is offline host-based testing.
+- Coverage applies to the shared protection module.
+- Power calculation uses simplified voltage-current
+  multiplication without power factor.
+
+OVERALL STATUS
+--------------
+Core firmware and experimental evaluations completed.
+QEMU overload trip and manual reset verified.
+

@@ -1,0 +1,32 @@
+# Compiled firmware and object files
+*.elf
+*.o
+
+# Ignore generated reports by default
+*.map
+*.su
+*.gcda
+*.gcno
+*.gcov
+
+# Keep research analysis reports
+!optimization/*.map
+!optimization/*.su
+!optimization/*.ci
+!coverage/*.gcov
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Raw dataset files (obtained separately)
+*.dat
+
+# Editor and OS files
+.vscode/
+.DS_Store

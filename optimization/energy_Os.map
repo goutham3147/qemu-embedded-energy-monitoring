@@ -1,0 +1,197 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+                              /tmp/ccUAY4FG.o (__aeabi_uldivmod)
+/usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+/usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00040000         xr
+RAM              0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cczJUUNa.o
+LOAD /tmp/ccUAY4FG.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+                0x20010000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x00000000       0x40
+ *(.isr_vector)
+ .isr_vector    0x00000000       0x40 /tmp/cczJUUNa.o
+
+.text           0x00000040      0x978
+ *(.text*)
+ .text          0x00000040        0x0 /tmp/cczJUUNa.o
+ .text.Reset_Handler
+                0x00000040        0xa /tmp/cczJUUNa.o
+                0x00000040                Reset_Handler
+                0x00000046                Default_Handler
+ *fill*         0x0000004a        0x2 
+ .text          0x0000004c      0x198 /tmp/ccUAY4FG.o
+                0x0000004c                uart_init
+                0x000000d4                uart_receive_char
+                0x000000e8                uart_send_char
+                0x000000f8                uart_send_string
+                0x0000010a                uart_send_number
+                0x0000014c                parse_field
+                0x0000018e                send_energy
+ .text.startup  0x000001e4      0x248 /tmp/ccUAY4FG.o
+                0x000001e4                main
+ .text          0x0000042c       0x30 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+                0x0000042c                __aeabi_uldivmod
+ .text          0x0000045c      0x2f4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+                0x0000045c                __udivmoddi4
+ .text          0x00000750        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+                0x00000750                __aeabi_ldiv0
+                0x00000750                __aeabi_idiv0
+ *(.rodata*)
+ .rodata.str1.1
+                0x00000754      0x25a /tmp/ccUAY4FG.o
+ *(.ARM.extab*)
+ .ARM.extab     0x000009ae        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ *(.ARM.exidx*)
+ *fill*         0x000009ae        0x2 
+ .ARM.exidx     0x000009b0        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+
+.glue_7         0x000009b8        0x0
+ .glue_7        0x000009b8        0x0 linker stubs
+
+.glue_7t        0x000009b8        0x0
+ .glue_7t       0x000009b8        0x0 linker stubs
+
+.vfp11_veneer   0x000009b8        0x0
+ .vfp11_veneer  0x000009b8        0x0 linker stubs
+
+.v4_bx          0x000009b8        0x0
+ .v4_bx         0x000009b8        0x0 linker stubs
+
+.iplt           0x000009b8        0x0
+ .iplt          0x000009b8        0x0 /tmp/cczJUUNa.o
+
+.rel.dyn        0x000009b8        0x0
+ .rel.iplt      0x000009b8        0x0 /tmp/cczJUUNa.o
+
+.data           0x20000000        0x1 load address 0x000009b8
+ *(.data*)
+ .data          0x20000000        0x0 /tmp/cczJUUNa.o
+ .data          0x20000000        0x1 /tmp/ccUAY4FG.o
+ .data          0x20000001        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x20000001        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .data          0x20000001        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.igot.plt       0x20000004        0x0 load address 0x000009b9
+ .igot.plt      0x20000004        0x0 /tmp/cczJUUNa.o
+
+.bss            0x20000008       0x18 load address 0x000009b9
+ *(.bss*)
+ .bss           0x20000008        0x0 /tmp/cczJUUNa.o
+ .bss           0x20000008       0x18 /tmp/ccUAY4FG.o
+ .bss           0x20000020        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x20000020        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .bss           0x20000020        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+ *(COMMON)
+OUTPUT(revision_extended/optimization/energy_Os.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 /tmp/cczJUUNa.o
+ .ARM.attributes
+                0x00000021       0x2d /tmp/ccUAY4FG.o
+ .ARM.attributes
+                0x0000004e       0x1d /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x0000006b       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000098       0x1d /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/ccUAY4FG.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+                                 0x27 (size before relaxing)
+
+.debug_line     0x00000000      0xb59
+ .debug_line    0x00000000       0x47 /tmp/cczJUUNa.o
+ .debug_line    0x00000047      0x4a2 /tmp/ccUAY4FG.o
+ .debug_line    0x000004e9       0x4e /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x00000537      0x5d8 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x00000b0f       0x4a /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0xc6
+ .debug_line_str
+                0x00000000       0xc6 /tmp/cczJUUNa.o
+                                 0x27 (size before relaxing)
+ .debug_line_str
+                0x000000c6        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+                                 0x93 (size before relaxing)
+ .debug_line_str
+                0x000000c6        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+                                 0x97 (size before relaxing)
+
+.debug_info     0x00000000      0xdff
+ .debug_info    0x00000000       0x24 /tmp/cczJUUNa.o
+ .debug_info    0x00000024      0x686 /tmp/ccUAY4FG.o
+ .debug_info    0x000006aa       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x000006ce      0x6f5 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000dc3       0x3c /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000      0x3f8
+ .debug_abbrev  0x00000000       0x14 /tmp/cczJUUNa.o
+ .debug_abbrev  0x00000014      0x240 /tmp/ccUAY4FG.o
+ .debug_abbrev  0x00000254       0x14 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x00000268      0x16a /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x000003d2       0x26 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0xa8
+ .debug_aranges
+                0x00000000       0x20 /tmp/cczJUUNa.o
+ .debug_aranges
+                0x00000020       0x28 /tmp/ccUAY4FG.o
+ .debug_aranges
+                0x00000048       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x00000068       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x00000088       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000      0x8d2
+ .debug_str     0x00000000      0x8d2 /tmp/cczJUUNa.o
+                                 0x36 (size before relaxing)
+ .debug_str     0x000008d2        0x0 /tmp/ccUAY4FG.o
+                                0x297 (size before relaxing)
+ .debug_str     0x000008d2        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+                                 0x9f (size before relaxing)
+ .debug_str     0x000008d2        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+                                0x67d (size before relaxing)
+ .debug_str     0x000008d2        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_dvmd_tls.o)
+                                 0xbf (size before relaxing)
+
+.debug_loclists
+                0x00000000      0xc63
+ .debug_loclists
+                0x00000000      0x1a0 /tmp/ccUAY4FG.o
+ .debug_loclists
+                0x000001a0      0xac3 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+
+.debug_rnglists
+                0x00000000       0xd3
+ .debug_rnglists
+                0x00000000       0x40 /tmp/ccUAY4FG.o
+ .debug_rnglists
+                0x00000040       0x93 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)
+
+.debug_frame    0x00000000      0x150
+ .debug_frame   0x00000000       0xf0 /tmp/ccUAY4FG.o
+ .debug_frame   0x000000f0       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000011c       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_udivmoddi4.o)

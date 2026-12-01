@@ -1,0 +1,29 @@
+UK-DALE DATASET EVALUATION
+Dataset: House 1 mains.dat (1 MB sample)
+Source: UK-DALE, CC BY 4.0
+
+=== C EVALUATOR ===
+=== UK-DALE C DATASET EVALUATION ===
+Valid records: 30810
+Overload records (>1500 W): 496
+Protection trips: 1
+Relay OFF records: 29077
+Minimum active power: 115.60 W
+Maximum active power: 3136.25 W
+Average interval: 1002.91 ms
+Minimum interval: 900.00 ms
+Maximum interval: 1300.00 ms
+Final relay state: OFF
+Protection latched: YES
+Energy while relay ON: 0.159034632 kWh
+
+=== PYTHON REFERENCE ===
+=== PYTHON REFERENCE EVALUATION ===
+Valid records: 30810
+Overload records (>1500 W): 496
+Protection trips: 1
+Trip record: 1734
+Relay OFF records: 29077
+Final relay state: OFF
+Protection latched: YES
+Energy while relay ON: 0.159034632 kWh

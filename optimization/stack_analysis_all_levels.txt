@@ -1,0 +1,69 @@
+WHOLE CALL-CHAIN STACK ANALYSIS
+================================
+
+Compiler: GNU Arm Embedded GCC 14.2.1
+Target: ARM Cortex-M3
+Platform: QEMU LM3S6965EVB
+RAM capacity: 65536 bytes
+Initial stack pointer: 0x20010000
+
+DEEPEST IDENTIFIED CALL CHAIN
+-----------------------------
+
+main()
+  -> send_energy()
+      -> __aeabi_uldivmod
+          -> __udivmoddi4
+
+Division helper stack frames:
+__aeabi_uldivmod       16 bytes
+__udivmoddi4           32 bytes
+Combined               48 bytes
+
+STACK ESTIMATES BY OPTIMIZATION LEVEL
+-------------------------------------
+
+Optimization   main   send_energy   Helpers   Total
+-O0            120    48            48        216 bytes
+-O1             96    24            48        168 bytes
+-O2             88    16            48        152 bytes
+-O3             88    32            48        168 bytes
+-Os             88    16            48        152 bytes
+-Og             80    16            48        144 bytes
+
+RESULTS
+-------
+
+Smallest estimated call-chain stack:
+-Og = 144 bytes
+
+-O2 and -Os:
+152 bytes
+
+Largest estimated call-chain stack:
+-O0 = 216 bytes
+
+The estimates include the main function, send_energy
+function, and nested 64-bit division helper frames.
+
+METHOD AND LIMITATIONS
+----------------------
+
+Function stack usage was obtained using GCC
+-fstack-usage and call relationships were examined
+using -fcallgraph-info.
+
+Division helper frame allocations were inspected
+in ARM disassembly. The linked helper implementation
+was present in all six optimization builds.
+
+These values represent static estimates of the
+deepest identified synchronous call chain. They
+are not runtime-measured maximum stack usage.
+
+Interrupt and exception stack requirements,
+startup stack usage, and any additional runtime
+library paths are not included.
+
+The 64 KB figure represents total target RAM,
+not verified free stack capacity.

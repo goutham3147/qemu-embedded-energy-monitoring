@@ -1,0 +1,20 @@
+graph: { title: "main.c"
+node: { title: "uart_init" label: "uart_init\nmain.c:31:6\n24 bytes (static)" }
+node: { title: "uart_receive_char" label: "uart_receive_char\nmain.c:50:6\n0 bytes (static)" }
+node: { title: "uart_send_char" label: "uart_send_char\nmain.c:56:6\n0 bytes (static)" }
+node: { title: "uart_send_string" label: "uart_send_string\nmain.c:62:6\n0 bytes (static)" }
+node: { title: "uart_send_number" label: "uart_send_number\nmain.c:68:6\n16 bytes (static)" }
+node: { title: "parse_field" label: "parse_field\nmain.c:89:5\n16 bytes (static)" }
+node: { title: "send_energy" label: "send_energy\nmain.c:111:6\n32 bytes (static)" }
+node: { title: "__aeabi_uldivmod" label: "__aeabi_uldivmod\n<built-in>" shape : ellipse }
+edge: { sourcename: "send_energy" targetname: "__aeabi_uldivmod" }
+edge: { sourcename: "send_energy" targetname: "__aeabi_uldivmod" }
+edge: { sourcename: "send_energy" targetname: "__aeabi_uldivmod" }
+node: { title: "main" label: "main\nmain.c:130:5\n88 bytes (static)" }
+edge: { sourcename: "main" targetname: "uart_init" label: "main.c:132:5" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:246:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:248:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:250:21" }
+edge: { sourcename: "main" targetname: "uart_send_number" label: "main.c:252:21" }
+edge: { sourcename: "main" targetname: "send_energy" label: "main.c:269:21" }
+}

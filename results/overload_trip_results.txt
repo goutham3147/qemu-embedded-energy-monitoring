@@ -1,0 +1,47 @@
+
+QEMU UART OVERLOAD TRIP TEST
+============================
+
+Platform: QEMU 10.2.1
+Target: LM3S6965EVB (ARM Cortex-M3)
+Firmware: Embedded C
+UART: TCP 127.0.0.1:5555
+
+Protection Configuration:
+Overload threshold: 1500 W
+Reset threshold: 1400 W
+Overload delay: 6000 ms
+
+Test Input:
+Voltage: 230 V
+Current: 7 A
+Power: 1610 W
+Elapsed interval per record: 2000 ms
+
+Observed Results:
+
+Record 1:
+Overload time: 2000 ms
+Relay: ON
+Status: OVERLOAD PENDING
+Energy: 0.000894 kWh
+
+Record 2:
+Overload time: 4000 ms
+Relay: ON
+Status: OVERLOAD PENDING
+Energy: 0.001789 kWh
+
+Record 3:
+Overload time: 6000 ms
+Relay: OFF
+Status: OVERLOAD LATCHED
+Energy: 0.001789 kWh
+
+Conclusion:
+The firmware successfully detected sustained overload and
+latched the virtual relay OFF after 6000 ms. Energy
+accumulation stopped after the relay trip.
+
+Test Result: PASS
+
