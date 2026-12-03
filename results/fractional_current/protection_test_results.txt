@@ -1,0 +1,47 @@
+FRACTIONAL-CURRENT PROTECTION TEST RESULTS
+==========================================
+
+Platform: QEMU LM3S6965EVB
+Processor: ARM Cortex-M3
+Firmware: energy_fractional.elf
+Optimization: -O2
+
+1. OVERLOAD TRIP TEST
+---------------------
+Input voltage:       230 V
+Input current:       13.043 A
+Calculated power:    3000 W
+Elapsed time:        6000 ms
+Accumulator:         9006000 W.ms
+Trip threshold:      9000000 W.ms
+Virtual relay:       OFF
+Status:              OVERLOAD LATCHED
+Result:              PASS
+
+2. SAFE READING WHILE LATCHED
+-----------------------------
+Input voltage:       230 V
+Input current:       5.000 A
+Calculated power:    1150 W
+Virtual relay:       OFF
+Status:              OVERLOAD LATCHED
+Result:              PASS
+
+3. MANUAL RESET
+---------------
+Command:              RESET
+Reset power limit:    1400 W
+Measured power:       1150 W
+Response:             MANUAL RESET ACCEPTED
+Virtual relay:        ON
+Result:               PASS
+
+OVERALL
+-------
+Overload trip:        PASS
+Safe reading:         PASS
+Manual reset:         PASS
+
+Note:
+Tests were performed using QEMU emulation.
+No physical relay or load was tested.

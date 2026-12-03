@@ -1,0 +1,43 @@
+MAJOR 6: INDEPENDENT REFERENCE AND REPEATED PROTECTION VALIDATION
+
+1. UK-DALE DATASET REPLAY
+Valid records: 30810
+Overload records: 496
+Protection trips: 1
+Relay OFF records: 29077
+Final relay state: OFF
+Energy while relay ON: 0.159034632 kWh
+
+2. QEMU SYSTICK REPEATED TRIP AND RECOVERY
+Firmware: simulations/systick_protection/main_systick.c
+Overload trips: 2
+Accepted manual resets: 2
+Final relay state: ON
+Final protection state: NORMAL
+
+3. RANDOMIZED DIFFERENTIAL TEST
+C harness: independent_test/protection_harness.c
+Python reference: independent_test/reference_model.py
+Random seed: 20261201
+Operations: 10035
+Overload samples: 5557
+Boundary-focused samples: 1156
+Protection trips: 311
+Accepted resets: 310
+Rejected resets: 787
+Intermediate-state mismatches: 0
+
+4. RESET SAFETY TEST
+RESET before valid sample: No state change
+RESET at 3000 W: Rejected
+RESET at 1400 W: Accepted
+Expected state transitions: 5
+Verified state transitions: 5
+
+5. VALIDATION LIMITATIONS
+The randomized comparison uses a separate native C harness and
+an independently written Python mathematical reference.
+It is not 10035 executions of the QEMU firmware.
+The UK-DALE replay contains one household dataset and one trip.
+The SysTick experiment is a QEMU simulation, not physical
+hardware timing validation.

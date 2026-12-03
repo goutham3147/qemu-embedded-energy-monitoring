@@ -1,0 +1,40 @@
+FRACTIONAL-CURRENT BOUNDARY TEST RESULTS
+========================================
+
+Platform: QEMU LM3S6965EVB
+Processor: ARM Cortex-M3
+Firmware: firmware/energy_fractional.elf
+Compiler optimization: -O2
+UART: TCP 127.0.0.1:5555
+
+VALID BOUNDARY TESTS
+--------------------
+
+Input             Expected Power    Actual Power    Result
+230,6.509,2000    1497 W            1497 W          PASS
+230,6.522,2000    1500 W            1500 W          PASS
+230,6.535,2000    1503 W            1503 W          PASS
+
+Accumulator observations:
+1497 W: 0 W.ms
+1500 W: 0 W.ms
+1503 W: 6000 W.ms
+
+INVALID INPUT TESTS
+-------------------
+
+Input             Expected Behavior                  Result
+6.1234 A          Reject more than 3 decimal places  PASS
+6. A              Reject missing fractional digits   PASS
+.522 A            Reject missing whole-number part   PASS
+-6.5 A            Reject negative current            PASS
+
+TOTAL
+-----
+Valid boundary tests: 3/3 PASS
+Invalid input tests:  4/4 PASS
+Overall:              7/7 PASS
+
+Note:
+These results are from QEMU firmware execution, not physical
+hardware testing.

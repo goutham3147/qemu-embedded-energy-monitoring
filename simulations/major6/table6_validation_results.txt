@@ -1,0 +1,34 @@
+TABLE 6 VALIDATION
+Sample interval: 2000 ms
+Overload threshold: 1500 W
+Definite-time delay: 6000 ms
+Integrating trip threshold: 9000000 W.ms
+==========================================================================================
+
+ One 1503 W sample between normal samples
+Samples: [1000, 1503, 1000]
+Baseline:    2 changes | ON
+Revised:     0 changes | ON
+Integrating: 0 changes | ON
+
+ Alternating 1501 W and 1499 W (8 samples)
+Samples: [1501, 1499, 1501, 1499, 1501, 1499, 1501, 1499]
+Baseline:    8 changes | ON
+Revised:     0 changes | ON
+Integrating: 0 changes | ON
+
+ Four 1503 W samples, then 1300 W
+Samples: [1503, 1503, 1503, 1503, 1300]
+Baseline:    2 changes | ON
+Revised:     1 changes | OFF (latched)
+Integrating: 0 changes | ON
+
+ Alternating 3000 W and 1400 W (8 samples)
+Samples: [3000, 1400, 3000, 1400, 3000, 1400, 3000, 1400]
+Baseline:    8 changes | ON
+Revised:     0 changes | ON
+Integrating: 1 changes | OFF (latched)
+
+==========================================================================================
+PASS: All four Table 6 rows match the expected results.
+PASS: All policies evaluated with 2000 ms per sample.
