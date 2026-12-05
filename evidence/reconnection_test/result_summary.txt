@@ -1,0 +1,24 @@
+Automatic UART Reconnection Test
+
+Connection attempts: 8
+Successful firmware sessions: 2
+Valid firmware responses: 59
+Successful reconnections: 1
+Final result: PASS
+
+Test conditions:
+- Virtual platform: QEMU LM3S6965EVB
+- Communication: TCP-backed UART
+- Measurement: 230 V, 5 A (1150 W)
+- Retry interval: 2 seconds
+- QEMU was stopped and restarted during the test.
+- The Python client remained running.
+- GDB resumed firmware execution after restart.
+
+Result:
+The Python client automatically re-established communication
+and received valid firmware responses without manual client restart.
+
+Limitation:
+This test validates reconnection in the QEMU TCP-backed UART
+environment, not physical UART hardware.
