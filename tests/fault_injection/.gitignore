@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+work/
+mutants_work/
+golden_reproduced.json
+mutation_results_reproduced.json
+ram.bin

@@ -1,0 +1,96 @@
+{
+ "T1_boundary": [
+  "Voltage: 88 V | Current: 17 A | Power: 1496 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.000831 kWh",
+  "Voltage: 500 V | Current: 3 A | Power: 1500 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.001664 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 2000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.002498 kWh",
+  "Voltage: 500 V | Current: 3 A | Power: 1500 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.003332 kWh",
+  "Voltage: 1000 V | Current: 1 A | Power: 1000 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.003887 kWh"
+ ],
+ "T2_trip": [
+  "Voltage: 230 V | Current: 2 A | Power: 460 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.000256 kWh",
+  "Voltage: 500 V | Current: 3 A | Power: 1500 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.001089 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 2000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.001923 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 4000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.002757 kWh",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002757 kWh",
+  "Voltage: 50 V | Current: 29 A | Power: 1450 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002757 kWh",
+  "RESET REJECTED | Power must be <= 1400 W",
+  "Voltage: 50 V | Current: 26 A | Power: 1300 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002757 kWh",
+  "MANUAL RESET ACCEPTED | Relay: ON",
+  "Voltage: 50 V | Current: 26 A | Power: 1300 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.003479 kWh"
+ ],
+ "T3_reset_1400": [
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "Voltage: 40 V | Current: 35 A | Power: 1400 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "MANUAL RESET ACCEPTED | Relay: ON",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "Voltage: 39 V | Current: 36 A | Power: 1404 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "RESET REJECTED | Power must be <= 1400 W",
+  "Voltage: 233 V | Current: 6 A | Power: 1398 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "MANUAL RESET ACCEPTED | Relay: ON"
+ ],
+ "T4_timer_clear": [
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 2000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.000834 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 4000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.001668 kWh",
+  "Voltage: 50 V | Current: 2 A | Power: 100 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.001723 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 2000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.002557 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 4000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.003391 kWh",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.003391 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.003391 kWh"
+ ],
+ "T5_delay_edge": [
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 5999 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.002501 kWh",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002501 kWh",
+  "Voltage: 230 V | Current: 5 A | Power: 1150 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002501 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002501 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.002501 kWh"
+ ],
+ "T6_reset_idle": [
+  "RESET NOT REQUIRED | Relay is not latched",
+  "Voltage: 230 V | Current: 5 A | Power: 1150 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.000639 kWh",
+  "RESET NOT REQUIRED | Relay is not latched"
+ ],
+ "T7_validation": [
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Voltage: 230 V | Current: 5 A | Power: 1150 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.019167 kWh",
+  "Invalid input. Use voltage,current,time_ms",
+  "Voltage: 1000 V | Current: 1 A | Power: 1000 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.019722 kWh",
+  "Invalid input. Use voltage,current,time_ms",
+  "Voltage: 230 V | Current: 1000 A | Power: 230000 W | Overload time: 10 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.020361 kWh",
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Invalid input. Use voltage,current,time_ms",
+  "Voltage: 230 V | Current: 5 A | Power: 1150 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.021000 kWh",
+  "Invalid input. Use voltage,current,time_ms",
+  "Input too long; line discarded",
+  "Input too long; line discarded",
+  "Voltage: 230 V | Current: 5 A | Power: 1150 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.021639 kWh"
+ ],
+ "T8_energy": [
+  "Voltage: 500 V | Current: 3 A | Power: 1500 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.025000 kWh",
+  "Voltage: 500 V | Current: 3 A | Power: 1500 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.050000 kWh",
+  "Voltage: 1000 V | Current: 1000 A | Power: 1000000 W | Overload time: 1000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.327778 kWh",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 1000 V | Current: 1000 A | Power: 1000000 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.327778 kWh",
+  "Voltage: 10 V | Current: 10 A | Power: 100 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.327778 kWh",
+  "MANUAL RESET ACCEPTED | Relay: ON",
+  "Voltage: 10 V | Current: 10 A | Power: 100 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.327806 kWh"
+ ],
+ "T9_after_reset": [
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "Voltage: 10 V | Current: 10 A | Power: 100 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000000 kWh",
+  "MANUAL RESET ACCEPTED | Relay: ON",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 2000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.000834 kWh",
+  "Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 4000 ms | Relay: ON | Status: OVERLOAD PENDING | Energy: 0.001668 kWh",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.001668 kWh"
+ ],
+ "T10_crlf": [
+  "Voltage: 230 V | Current: 5 A | Power: 1150 W | Overload time: 0 ms | Relay: ON | Status: NORMAL | Energy: 0.000639 kWh",
+  "RESET NOT REQUIRED | Relay is not latched",
+  "OVERLOAD TRIPPED | Protection latched || Voltage: 79 V | Current: 19 A | Power: 1501 W | Overload time: 6000 ms | Relay: OFF | Status: OVERLOAD LATCHED | Energy: 0.000639 kWh",
+  "RESET REJECTED | Power must be <= 1400 W"
+ ]
+}

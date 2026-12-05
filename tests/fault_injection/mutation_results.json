@@ -1,0 +1,245 @@
+[
+ [
+  "M01",
+  "Overload test power > 1500 changed to >=",
+  "KILLED",
+  [
+   "T1_boundary",
+   "T2_trip",
+   "T8_energy"
+  ],
+  null
+ ],
+ [
+  "M02",
+  "Status text test power > 1500 changed to >=",
+  "KILLED",
+  [
+   "T1_boundary",
+   "T2_trip",
+   "T8_energy"
+  ],
+  null
+ ],
+ [
+  "M03",
+  "Overload limit 1500 W changed to 1600 W",
+  "KILLED",
+  [
+   "T1_boundary",
+   "T2_trip",
+   "T3_reset_1400",
+   "T4_timer_clear",
+   "T5_delay_edge",
+   "T9_after_reset",
+   "T10_crlf"
+  ],
+  null
+ ],
+ [
+  "M04",
+  "Overload delay 6000 ms changed to 5000 ms",
+  "KILLED",
+  [
+   "T2_trip",
+   "T3_reset_1400",
+   "T4_timer_clear",
+   "T5_delay_edge",
+   "T8_energy",
+   "T9_after_reset",
+   "T10_crlf"
+  ],
+  null
+ ],
+ [
+  "M05",
+  "Reset limit 1400 W changed to 1450 W",
+  "KILLED",
+  [
+   "T2_trip",
+   "T3_reset_1400"
+  ],
+  null
+ ],
+ [
+  "M06",
+  "Reset condition <= 1400 W changed to < 1400 W",
+  "KILLED",
+  [
+   "T3_reset_1400"
+  ],
+  null
+ ],
+ [
+  "M07",
+  "Timer not cleared when power returns to normal",
+  "KILLED",
+  [
+   "T1_boundary",
+   "T4_timer_clear",
+   "T7_validation"
+  ],
+  null
+ ],
+ [
+  "M08",
+  "Delay comparison elapsed >= remaining changed to >",
+  "SURVIVED",
+  [],
+  null
+ ],
+ [
+  "M09",
+  "Trip comparison timer >= delay changed to >",
+  "KILLED",
+  [
+   "T2_trip",
+   "T3_reset_1400",
+   "T4_timer_clear",
+   "T5_delay_edge",
+   "T8_energy",
+   "T9_after_reset",
+   "T10_crlf"
+  ],
+  null
+ ],
+ [
+  "M10",
+  "Trip does not set the latch flag",
+  "KILLED",
+  [
+   "T2_trip",
+   "T3_reset_1400",
+   "T4_timer_clear",
+   "T5_delay_edge",
+   "T8_energy",
+   "T9_after_reset",
+   "T10_crlf"
+  ],
+  null
+ ],
+ [
+  "M11",
+  "Energy accumulated regardless of relay state",
+  "KILLED",
+  [
+   "T2_trip",
+   "T3_reset_1400",
+   "T4_timer_clear",
+   "T5_delay_edge",
+   "T8_energy",
+   "T9_after_reset",
+   "T10_crlf"
+  ],
+  null
+ ],
+ [
+  "M12",
+  "Manual reset does not clear the overload timer",
+  "KILLED",
+  [
+   "T9_after_reset"
+  ],
+  null
+ ],
+ [
+  "M13",
+  "Manual reset does not switch the relay back ON",
+  "SURVIVED",
+  [],
+  null
+ ],
+ [
+  "M14",
+  "Maximum interval 60000 ms changed to 600000 ms",
+  "KILLED",
+  [
+   "T7_validation"
+  ],
+  null
+ ],
+ [
+  "M15",
+  "Maximum voltage 1000 V changed to 1001 V",
+  "KILLED",
+  [
+   "T7_validation"
+  ],
+  null
+ ],
+ [
+  "M16",
+  "Maximum current 1000 A changed to 999 A",
+  "KILLED",
+  [
+   "T7_validation",
+   "T8_energy"
+  ],
+  null
+ ],
+ [
+  "M17",
+  "Minimum interval > 0 changed to >= 0",
+  "KILLED",
+  [
+   "T7_validation"
+  ],
+  null
+ ],
+ [
+  "M18",
+  "Reset accepted without checking the latch",
+  "KILLED",
+  [
+   "T6_reset_idle",
+   "T10_crlf"
+  ],
+  null
+ ],
+ [
+  "M19",
+  "Reset does not require a valid sample",
+  "SURVIVED",
+  [],
+  null
+ ],
+ [
+  "M20",
+  "Input buffer size 48 changed to 64",
+  "KILLED",
+  [
+   "T7_validation"
+  ],
+  null
+ ],
+ [
+  "M21",
+  "Latch not checked: overload logic runs while latched",
+  "KILLED",
+  [
+   "T2_trip",
+   "T3_reset_1400",
+   "T4_timer_clear",
+   "T5_delay_edge",
+   "T8_energy",
+   "T9_after_reset"
+  ],
+  null
+ ],
+ [
+  "M22",
+  "Energy rounding offset 1800 removed",
+  "KILLED",
+  [
+   "T1_boundary",
+   "T2_trip",
+   "T4_timer_clear",
+   "T6_reset_idle",
+   "T7_validation",
+   "T8_energy",
+   "T9_after_reset",
+   "T10_crlf"
+  ],
+  null
+ ]
+]
