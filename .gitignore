@@ -30,3 +30,8 @@ __pycache__/
 # Editor and OS files
 .vscode/
 .DS_Store
+
+# Preserve baseline firmware comparison evidence
+!evidence/baseline_comparison/*.elf
+!evidence/baseline_comparison/*.map
+!evidence/baseline_comparison/*.su
